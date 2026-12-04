@@ -1754,7 +1754,7 @@ function axlHarnessState(x) {
 
 function axlOpenInCursor(id, small) {
   return h("button", { class: "btn", style: small ? "padding:2px 10px;font-size:12px" : null, onclick: async () => {
-    try { const r = await api(axlUrl(id, "/open-cursor"), { method: "POST", body: {} }); if (!r.opened) showError(new Error("Could not open Cursor. Open the folder in Cursor yourself.")); } catch (err) { showError(err); }
+    try { const r = await api(axlUrl(id, "/open-cursor"), { method: "POST", body: {} }); if (!r.opened) showError(new Error("Could not open Grok Build or Cursor. Open the folder in it yourself.")); } catch (err) { showError(err); }
   } }, "Open in Cursor");
 }
 

@@ -262,6 +262,9 @@
   `gctk project-tool --project <id> --tool <name>`. Command, arguments and which variables get the
   credentials live in `axl.json`, never in the folder; the project page sends template ids, not
   commands (commands are entered only in the MCP catalog). Cursor only (no Claude Code project config).
+  "Open in Cursor" (`openInCursor`, decision 2026-12-04) runs the app's own CLI, `<app>/Contents/
+  Resources/app/bin/<cli> editor <folder>`, Grok Build (Cursor's internal build, same bundle id) before
+  Cursor; `open -a` is only the fallback, because it hands the folder to the Agents window, not an editor.
   AXL workshops get the same tools next to the harness, at creation and later in their settings
   (folder status, tier checks and `gc_axl` cover them). A server linked to an org has its
   credential variables only in its launch record (`keys`), and `toolTemplates` reads them there.
